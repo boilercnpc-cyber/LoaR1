@@ -1,0 +1,8 @@
+info.dourok.voicebot
+com.phicomm.speaker.device
+com.phicomm.speaker.airskill
+com.phicomm.speaker.otaservice
+com.phicomm.speaker.exceptionreporter
+com.phicomm.speaker.bugreport
+com.phicomm.speaker.productiontest
+com.phicomm.speaker.systemtool

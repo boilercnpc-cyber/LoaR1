@@ -1,0 +1,45 @@
+CAI TRO LY AI XIAOZHI CHO LOA PHICOMM R1
+=========================================
+
+CAN GI:
+- Mot may tinh Windows.
+- Loa Phicomm R1.
+Khong can cai them phan mem nao, moi thu da nam trong thu muc nay.
+
+CAC BUOC (cai mat khoang 1 phut, bo cai tu tim loa, khong can go IP):
+1. Cho may tinh va loa chung mang:
+   - Loa DA vao WiFi nha: chi can may tinh noi cung WiFi do.
+   - Loa moi: cam dien, cho khoi dong xong, giu nut tron tren dinh loa
+     khoang 6 giay den khi loa bao da bat ket noi. Loa phat song WiFi
+     "Phicomm_R1_xxxx". Tren may tinh bam bieu tuong WiFi (goc phai duoi
+     man hinh), chon song do (khong can mat khau).
+2. Bam doi (double-click) vao file:  Cai Loa R1
+   Lam theo huong dan hien tren man hinh.
+3. Cai xong, mo trinh duyet vao dia chi may hien ra (vi du http://192.168.43.1:8088):
+   - Vao muc WiFi de cho loa ket noi WiFi nha ban.
+   - Loa duoc DUNG THU DAY DU 3 NGAY ngay sau khi cai.
+   - Noi "Hi Mimi" hoac bam nut tren dinh loa de noi chuyen.
+
+SAU 3 NGAY DUNG THU:
+- Tro ly AI van tro chuyen binh thuong.
+- Cac tinh nang mo rong bi khoa. Muon dung tiep: vao trang web cua loa,
+  chep dia chi MAC, gui admin trong nhom Telegram de duoc kich hoat:
+  https://t.me/phicommr1
+- Nghe nhac: nhap dia chi may chu nhac cua ban o trang web cua loa.
+
+MUON GO, TRA LOA VE NHU CU:
+- Bam doi vao file:  Go cai dat
+
+LUU Y AN TOAN:
+- Loa R1 luon mo cong ket noi 5555 khong co mat khau. DUNG mo (port forward)
+  cong 5555 hay IP loa ra Internet tren router, va nen tat UPnP, de nguoi la
+  khong vao duoc loa.
+
+HUONG DAN, VIDEO:
+- Trang gioi thieu + tai bo cai:  https://nap.xiaozhivn.click/loa-phicomm-r1
+- Video phan 1 - Cai dat tu dau:  https://www.youtube.com/watch?v=BQBuEK8j3fI
+- Video phan 2 - Thiet lap tren dien thoai:  https://www.youtube.com/watch?v=YPVmnzdqRCQ
+- Video phan 3 - Go cai dat:  https://www.youtube.com/watch?v=GP8xg7uxTUc
+- Video gioi thieu loa:  https://www.youtube.com/watch?v=Q95vlvzVt3g
+- Kenh YouTube:  https://www.youtube.com/@viettran879
+- Nhom Telegram ho tro, kich hoat:  https://t.me/phicommr1
